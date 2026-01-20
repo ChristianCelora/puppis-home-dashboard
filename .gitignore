@@ -1,0 +1,11 @@
+.vscode
+
+vendor/
+node_modules/
+
+storage/logs/*
+bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+composer.lock
+.env
